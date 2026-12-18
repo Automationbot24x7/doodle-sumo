@@ -38,6 +38,8 @@ a { color: var(--blue); }
 .logo .w1 { color: var(--blue); display: inline-block; transform: rotate(-4deg); }
 .logo .w2 { color: var(--red); display: inline-block; transform: rotate(3deg); text-decoration: underline wavy var(--yellow) 6px; text-underline-offset: 10px; }
 .tag { font-family: var(--hand); font-size: 26px; margin: 4px 0 0; color: var(--ink-2); }
+.v2note { display: inline-block; margin: 8px 0 2px; padding: 3px 12px 4px; font-family: var(--hand); font-size: 21px; line-height: 1.2; color: var(--ink); background: #fff2b3; border: 2px solid var(--ink); border-radius: 10px; box-shadow: 3px 3px 0 var(--ink); transform: rotate(-1.5deg); }
+.v2note b { color: var(--red); }
 .pick { font-family: var(--hand); font-size: 32px; margin: 18px 0 6px; }
 
 .roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
